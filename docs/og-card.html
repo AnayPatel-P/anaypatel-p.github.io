@@ -30,13 +30,13 @@
   .front.closed { box-shadow: inset 0 1px 0 rgb(255 255 255 / .3), inset 0 -3px 0 rgb(0 0 0 / .07); background: #D9E0D7; }
   .holder { background: var(--label); border: 3px solid var(--brass); border-radius: 2px; padding: 5px 12px 6px; }
   .holder b { display: block; font: 700 18px "Courier Prime"; letter-spacing: .08em; text-transform: uppercase; }
-  .holder span { font: 400 13px "Courier Prime"; color: var(--paper-ink-2); }
+  .holder span { font: 400 11.5px "Courier Prime"; color: var(--paper-ink-2); white-space: nowrap; }
   .pull { width: 84px; height: 20px; border-radius: 3px 3px 999px 999px; background: var(--brass); border: 1px solid var(--brass-edge); box-shadow: inset 0 1px 0 var(--brass-hi), 0 2px 3px rgb(0 0 0 / .28); }
-  .tray { margin: -12px 10px 0; background: var(--tray); border: 1px solid var(--edge); border-top: 0; border-radius: 0 0 4px 4px; box-shadow: inset 0 14px 14px -12px rgb(0 0 0 / .32); padding: 22px 16px 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .spec { background: var(--paper); border-radius: 3px; padding: 8px; box-shadow: 0 10px 20px -14px rgb(20 38 31 / .55); }
+  .tray { margin: -12px 10px 0; background: var(--tray); border: 1px solid var(--edge); border-top: 0; border-radius: 0 0 4px 4px; box-shadow: inset 0 14px 14px -12px rgb(0 0 0 / .32); padding: 22px 16px 16px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .spec { background: var(--paper); border-radius: 3px; padding: 6px; box-shadow: 0 10px 20px -14px rgb(20 38 31 / .55); }
   .spec img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border: 1px solid var(--paper-edge); }
-  .spec b { display: block; margin-top: 8px; font: 800 20px/1 "Bricolage Grotesque"; letter-spacing: -0.02em; }
-  .spec span { display: block; margin-top: 6px; font: 700 12px "Courier Prime"; color: var(--live); }
+  .spec b { display: block; margin-top: 8px; font: 800 15px/1.05 "Bricolage Grotesque"; letter-spacing: -0.02em; }
+  .spec span { display: block; margin-top: 6px; font: 700 11px "Courier Prime"; color: var(--live); }
 </style>
 </head>
 <body>
@@ -47,11 +47,13 @@
   </div>
   <span class="url">anaypatel-p.github.io</span>
   <div class="cab">
-    <div class="front"><span class="holder"><b>Shipped</b><span>InvestEdge · Plotted · MarketLens</span></span><span class="pull"></span></div>
+    <div class="front"><span class="holder"><b>Shipped</b><span>InvestEdge · Plotted · MarketLens · Examiner · Mission Control</span></span><span class="pull"></span></div>
     <div class="tray">
       <div class="spec"><img src="../assets/investedge-rewind.webp" alt=""><b>InvestEdge</b><span>● LIVE</span></div>
       <div class="spec"><img src="../assets/plotted-route-map.webp" alt=""><b>Plotted</b><span>● LIVE</span></div>
       <div class="spec"><img src="../assets/marketlens-sharp.webp" alt=""><b>MarketLens</b><span>● LIVE</span></div>
+      <div class="spec"><img src="../assets/examiner-diff.webp" alt=""><b>Examiner</b><span>● LIVE</span></div>
+      <div class="spec"><img src="../assets/mission-control-typing.webp" alt=""><b>Mission Control</b><span>RUNS LOCALLY</span></div>
     </div>
     <div class="front closed"><span class="holder"><b>Toolkit</b><span>Six Claude skills I designed</span></span><span class="pull"></span></div>
     <div class="front closed"><span class="holder"><b>Field record</b><span>Wio Bank · Estée Lauder · UT Austin</span></span><span class="pull"></span></div>
