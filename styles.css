@@ -276,6 +276,14 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em;
   .shelf .links { gap: .5rem .75rem; align-self: start; }
   .shelf .go { padding-inline: .75rem; }
   .shelf .data, .shelf .more { align-self: start; }
+  /* an odd card out on the last row takes the whole row: plate left, text right */
+  .shelf:has(> .specimen:nth-child(4)) > .specimen:last-child:nth-child(odd) {
+    grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none;
+    align-content: start; column-gap: 1.25rem;
+  }
+  .shelf:has(> .specimen:nth-child(4)) > .specimen:last-child:nth-child(odd) .plate { grid-column: 1; grid-row: 1 / span 5; }
+  .shelf:has(> .specimen:nth-child(4)) > .specimen:last-child:nth-child(odd) .spec-body > * { grid-column: 2; }
+  .shelf:has(> .specimen:nth-child(4)) > .specimen:last-child:nth-child(odd) .spec-body h3 { margin-top: 0; }
 }
 .plate img {
   display: block; width: 100%; height: auto; aspect-ratio: 16 / 10;
