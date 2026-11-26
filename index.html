@@ -108,7 +108,7 @@
             </figure>
             <div class="spec-body">
               <h3>Plotted</h3>
-              <p class="summary">Your degree as a route map: every semester a station, every requirement a line, checked live against your school’s real catalog. Starting with UT&nbsp;Austin (Math, CS) and Texas&nbsp;A&amp;M (Data Engineering).</p>
+              <p class="summary">Your degree as a route map: every semester a station, every requirement a line, checked live against your school’s real catalog. About 17,000 courses scraped so far, from UT&nbsp;Austin (Math, CS) and Texas&nbsp;A&amp;M (Data Engineering).</p>
               <dl class="data">
                 <div><dt>Status</dt><dd><span class="live">Live</span> · Nov 2026</dd></div>
               </dl>
@@ -131,7 +131,7 @@
             </figure>
             <div class="spec-body">
               <h3>MarketLens</h3>
-              <p class="summary">A stock dashboard that writes its own headline. Live watchlist, technical charts and real portfolio P&amp;L, measured against the same money in the S&amp;P&nbsp;500.</p>
+              <p class="summary">A stock dashboard that explains each day’s move. It splits every stock’s return into market, sector and stock-specific parts, which explain 36% of daily moves out of sample vs 7% for SPY alone (betas fitted on prior days).</p>
               <dl class="data">
                 <div><dt>Status</dt><dd><span class="live">Live</span> · Nov 2026</dd></div>
               </dl>
@@ -142,7 +142,7 @@
               <details class="more">
                 <summary>How it works</summary>
                 <dl class="data stack"><div><dt>Stack</dt><dd>FastAPI, pandas, WebSockets, React, TypeScript, Supabase, Alpaca, Fly.io, Playwright</dd></div></dl>
-                <p>Rebuilt from scratch. FastAPI computes indicators and average-cost P&amp;L server-side (Wilder RSI checked against the textbook; Decimal math tested against hand-worked trades). One upstream Alpaca stream fans out to every browser over a shared WebSocket. Watchlists and trades live in Supabase under row-level security, proven by a check against the real project. Scrub the chart and the headline rewrites itself; four switchable “lenses”, all WCAG AA. One-click demo, no sign-up.</p>
+                <p>Rebuilt from scratch. FastAPI computes indicators and average-cost P&amp;L server-side (Wilder RSI checked against the textbook; Decimal math tested against hand-worked trades). One upstream Alpaca stream fans out to every browser over a shared WebSocket. Watchlists and trades live in Supabase under row-level security, proven by a check against the real project. Scrub the chart and the headline rewrites itself; Paper, Night and Auto themes. One-click demo, no sign-up.</p>
                 <p class="built">Built with <a href="#s-project-manager" data-open="toolkit" data-light="s-project-manager">project-manager</a> and <a href="#s-original-ui" data-open="toolkit" data-light="s-original-ui">original-ui</a></p>
               </details>
             </div>
@@ -154,7 +154,7 @@
             </figure>
             <div class="spec-body">
               <h3>Examiner</h3>
-              <p class="summary">An eval harness that grades a bank chatbot against the text of Regulation&nbsp;E itself. Grounding the bot takes it from 21% to 92% on 127 cited scenarios, and a CI gate keeps it from sliding back.</p>
+              <p class="summary">An eval harness that grades a bank chatbot against the text of Regulation&nbsp;E itself. Grounding the bot takes it from 21% to 92% on 127 cited scenarios, and a regression gate with an 85% floor is built in.</p>
               <dl class="data">
                 <div><dt>Status</dt><dd><span class="live">Live</span> · Nov 2026</dd></div>
               </dl>
@@ -176,7 +176,7 @@
             </figure>
             <div class="spec-body">
               <h3>Mission Control</h3>
-              <p class="summary">A local page for watching Claude Code work. Each edit types itself out as it lands, a small robot explains it in plain English, and a nudge box slips a note into the running session without stopping it.</p>
+              <p class="summary">A local page for watching Claude Code work. Each edit types itself out as it lands, a small robot explains it in plain English, and a nudge box slips a note into the running session without stopping it. The hook adds 18&nbsp;ms per tool call at p95.</p>
               <dl class="data">
                 <div><dt>Status</dt><dd>Runs locally · Nov 2026</dd></div>
               </dl>
