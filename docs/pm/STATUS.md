@@ -1,5 +1,7 @@
 # Status
 
+> **2026-11-26:** this file is out of date (it describes v1, "Lab Notebook x The Line"). The README is the current doc. The site now shows five projects: InvestEdge, Plotted, MarketLens, Examiner and Mission Control. History below is kept as it was.
+
 **Updated:** 2026-11-17
 **Current phase:** D – shipped (v1 live)
 **Current milestone:** —
