@@ -85,7 +85,7 @@
             </figure>
             <div class="spec-body">
               <h3>InvestEdge</h3>
-              <p class="summary">An educational stock app that runs four forecasting models on all 503 S&amp;P&nbsp;500 stocks every night, then replays a year of their old forecasts against what really happened.</p>
+              <p class="summary">An educational stock app that runs four forecasting models on all 503 S&amp;P&nbsp;500 stocks every night, then replays a year of their old forecasts against what really happened. Across 499 stocks, 0 model wins survive a test for luck.</p>
               <dl class="data">
                 <div><dt>Status</dt><dd><span class="live">Live</span> · Nov 2026</dd></div>
               </dl>
@@ -96,7 +96,7 @@
               <details class="more">
                 <summary>How it works</summary>
                 <dl class="data stack"><div><dt>Stack</dt><dd>Python, DuckDB, statsforecast, Prophet, arch, React, FastAPI, Claude API, GitHub Actions</dd></div></dl>
-                <p>Nightly GitHub Actions pipeline → DuckDB → ~3,000 static JSON files → React on GitHub Pages. ARIMA, ETS, Prophet and GARCH, backtested with a leakage test. Signature interaction, “Rewind &amp; Release”: the chart works like a barograph drum. Drag or flick it back to a past forecast date (1:1 tracking, spring snap, rubber-band ends), and the models’ futures are pencilled in while reality inks itself through them. An outlook strip counts how many of those futures end higher, next to the model’s real track record. Optional Claude tutor that looks numbers up instead of guessing and declines buy/sell questions.</p>
+                <p>Nightly GitHub Actions pipeline → DuckDB → ~3,000 static JSON files → React on GitHub Pages. ARIMA, ETS, Prophet and GARCH, backtested with a leakage test, then checked with Diebold-Mariano plus a false-discovery correction for the wins and Kupiec and Christoffersen tests for the ranges (Prophet’s 95% range is too narrow on 92% of stocks). Signature interaction, “Rewind &amp; Release”: the chart works like a barograph drum. Drag or flick it back to a past forecast date (1:1 tracking, spring snap, rubber-band ends), and the models’ futures are pencilled in while reality inks itself through them. An outlook strip counts how many of those futures end higher, next to the model’s real track record. Optional Claude tutor that looks numbers up instead of guessing and declines buy/sell questions.</p>
                 <p class="built">Built with <a href="#s-project-manager" data-open="toolkit" data-light="s-project-manager">project-manager</a> and <a href="#s-original-ui" data-open="toolkit" data-light="s-original-ui">original-ui</a></p>
               </details>
             </div>
